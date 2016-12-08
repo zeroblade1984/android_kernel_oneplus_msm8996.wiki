@@ -1,5 +1,5 @@
 ### Kernel Features
-The kernel is based on stock LG Source which has a few modifications and additions to maximize the unit's potential..
+The kernel is based on stock OnePlus 3 source which has a few modifications and additions to maximize the unit's potential..
 
 * No long Intro's that will make you fall asleep..
 * Simple and no fancy stuff..(more does not guarantee it's better)
