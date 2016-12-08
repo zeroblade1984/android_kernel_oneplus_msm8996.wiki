@@ -5,8 +5,9 @@ All Images/Packages are flashable via **TWRP**.
 
 ***
 ## 12-09-2016
+- Initial Release
 
-
+Oxygen OS 3.2.8: [:package:](https://github.com/zeroblade1984/android_kernel_oneplus_msm8996/releases/download/bld1/OP3-prod-bld1.zip)<br>
 
 
 
