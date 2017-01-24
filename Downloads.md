@@ -4,6 +4,11 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
+## 01-24-2017
+- Update for OOS4 (small)
+
+Grab builds here: [:package:](https://github.com/zeroblade1984/android_kernel_oneplus_msm8996/releases/tag/Nougat-BLD2)<br>
+
 ## 01-21-2017
 - Nougat for both LOS14 and OOS4
 
