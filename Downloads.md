@@ -4,6 +4,12 @@ Section for Downloads and Changelog
 All Images/Packages are flashable via **TWRP**.
 
 ***
+## 02-12-2017
+- Update for OOS4 (OOS4.0.3)
+- Some refactoring to Toolchain
+
+Grab builds here: [:package:](https://github.com/zeroblade1984/android_kernel_oneplus_msm8996/releases/tag/bld3)<br>
+
 ## 01-24-2017
 - Update for OOS4 (small)
 
