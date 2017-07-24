@@ -4,7 +4,6 @@ The kernel is based on stock OnePlus 3 source which has a few modifications and 
 * No long Intro's that will make you fall asleep..
 * Simple and no fancy stuff..(more does not guarantee it's better)
 * Built with my OWN toolchain based on **stable** release of GCC 4.8.x/4.9.x/5.x.x (no fancy heavy beta features..strictly follows Google's standards for toolchain build)
-* Unsecure kernel image..
 
 ### Development Targets
 This started out as a personal project that ended up with good results so why not share it..at the same time its a perfect moment to practice some development skills..I am not after the fame/recognition but instead I want people coming in and share the kind of _"user-experience"_ they have after using my work..keeping it simple is the name of my game and simple innovations will be implemented..no hardcore, fancy, broken stuff will be implemented..this is still a personal project so keeping things stable for daily use is the main goal..
